@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <header>
+        <h1>Formulário de cadastro</h1>
+    </header>
+
+    <main>
+        <form>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+
+            <label for="idade">Idade (18-100):</label>
+            <input type="number" name="idade" id="idade" min="18" max="100" required>
+
+            <label for="site">Site (opcional):</label>
+            <input type="url" name="site" id="site" placeholder="https://exemplo.com">
+
+            <label for="telefone">Telefone: (xx xxxxx-xxxx):</label>
+            <input type="text" name="telefone" id="telefone" pattern="\(\d{2}\) 9\d{4}-\d{4}" placeholder="(xx) xxxxx-xxxx" required>
+
+            <label for="data">Data de nascimento:</label>
+            <input type="date" name="data" id="data" min="1900-01-01" max="2013-01-01" required>
+
+            <label for="senha">Senha (mín 8 carcteres):</label>
+            <input type="password" name="senha" id="senha" minlength="8" required>
+
+            <label for="cpf">CPF:</label>
+            <input type="text" name="cpf" id="cpf" data-type="cpf" pattern="\d{3}.\d{3}.\d{3}-\d{2}" placeholder="123.456.789-00" required>
+        </form>
+    </main>
+    
+</body>
+</html>

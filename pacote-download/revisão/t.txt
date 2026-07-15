@@ -1,0 +1,12 @@
+Ficha de inscrição: ok
+nome ok 
+data de nascimento ok
+sexo ok
+email ok
+tel ok
+login sgc ok
+sena sgc ok
+escolha seu cargo fav
+sugestões 
+termo de compromisso (fieldset)
+enviar/reset

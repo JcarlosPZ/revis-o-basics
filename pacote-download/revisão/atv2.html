@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha de inscrição</title>
+</head>
+<body>
+    <header>
+        <h1>Ficha de inscrição clube pioneiros</h1>
+    </header>
+    <main>
+        <section name="formulário">
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" required>
+
+                <label for="sexo">Sexo:</label>
+                <select name="sexo" id="sexo">
+                    <option>Selecione</option>
+                    <option>Masculino</option>
+                    <option>Feminino</option>
+                    <option>Outro</option>
+                </select>
+
+                <label for="Data">Data de nascimento:</label>
+                <input type="date" name="data" id="data">
+
+                
+                <label for="telelfone">Telefone:</label>
+                <input type="tel" name="telefone" id="telefone">
+                
+                <label for="email">Email sgc:</label>
+                <input type="email" name="email" id="email">
+                
+                <label for="senha">Senha sgc:</label>
+                <input type="password" name="senha" id="senha">
+                
+                <label for="cargo">Cargo:</label>
+                <select name="cargo" id="cargo">
+                    <option>Selecione</option>
+                    <option>Conselheiro</option>
+                    <option>Instrutor</option>
+                    <option>Cons. associado</option>
+                    <option>Mídia</option>
+                </select>
+
+                <label for="sugestao">Sugestões para o clube:</label>
+                <textarea name="sugestao" id="sugestao" rows="10" cols="60" placeholder="Sugestões..."></textarea>
+
+                <fieldset>
+                    <legend>Batizado?</legend>
+                    <input type="radio" name="batizado" id="batizadoSim" value="sim">Sim
+                    <input type="radio" name="batizado" id="batizadoNao" value="nao">Não
+                </fieldset>
+
+                <button type="submit" id="enviar" name="enviar">Enviar</button>
+                <button type="reset" id="limpar" name="limpar">Limpar</button>
+
+            </form>
+        </section>
+    </main>
+    
+</body>
+</html>

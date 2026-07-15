@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>teste mouse</title>
+    <style>
+        body{
+            font: normal 12pt Arial;
+            background: rgb(146, 141, 173);
+        }
+        div#caixa{
+            font: normal 20pt Arial;
+            background: rgb(8, 84, 146);
+            width: 200px;
+            height:200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>Testando se o mouse funciona</h1>
+    <div id = "caixa" >
+        Teste do mouse
+    </div>
+    <p>Passe o mouse sobre a caixa acima, clie e solte o botão do mouse</p>
+
+    <script>
+        var caixa = window.document.getElementById('caixa')
+
+        var textoInicial = caixa.innerText
+        var corInicial = getComputedStyle(caixa).backgroundColor
+
+        caixa.addEventListener('mousedown', clicar)
+        caixa.addEventListener('mouseup', soltar)
+        caixa.addEventListener('mouseout', saiu)  
+        caixa.addEventListener('mouseenter', entrou)
+        
+        function clicar(){
+            caixa.innerText = 'Segurando...'
+            caixa.style.background = 'rgb(255, 0, 0)'
+        }
+
+        function entrou(){
+            caixa.innerText = 'clicque aqui'
+            caixa.style.background = 'rgb(90, 54, 146)'
+        }
+
+        function soltar(){
+            caixa.innerText = 'Soltou!'
+            caixa.style.background = 'rgb(8, 84, 146)'
+        }
+
+        function saiu(){
+            caixa.innerText = textoInicial
+            caixa.style.background = corInicial
+           
+        }
+    </script>
+    
+</body>
+</html>

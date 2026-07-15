@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 1 - Seleção de Elementos</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        div { padding: 10px; margin: 10px 0; border: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+    <h1>Seleção de Elementos DOM</h1>
+    
+    <div id="caixa-vermelha">Elemento com ID</div>
+    <div class="caixa-azul">Elemento 1 com classe</div>
+    <div class="caixa-azul">Elemento 2 com classe</div>
+    <div data-tipo="especial">Elemento com atributo</div>
+
+    <script>
+        // Seu código JavaScript aqui
+    </script>
+</body>
+</html>

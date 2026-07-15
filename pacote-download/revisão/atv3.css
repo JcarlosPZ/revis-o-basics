@@ -1,0 +1,145 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.produtos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-content: center;
+    align-items: stretch;
+    padding: 20px;
+}
+
+.card{
+    flex: 1 1 250px;
+    min-width: 250px;
+    max-width: 300px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+}
+
+.card img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+#rash img{
+    transform: scale(1.05);
+    transform-origin: bottom;
+}
+
+#faixa img{
+    object-position: -30px;
+}
+
+.card h2{
+    padding: 10px 15px 0px 15px;
+}
+
+.card ul{
+    list-style: none;
+    padding: 10px 15px;
+    font-size: 0.9em;
+    color: #999393;
+}
+
+.card data{
+    display: block;
+    font-size: 1.5em;
+    color: #27ae60;
+    font-weight: bold;
+    padding: 0px 15px;
+}
+
+.card button{
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card button:hover{
+    background: #2980b9;
+}
+
+.card button:active{
+    transform: scale(1.02);
+}
+
+.card button {
+    position: relative;
+    overflow: hidden;
+}
+
+.card{
+    transition: transform 0.4s ease, box-shadow 0.3s ease;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px)
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
+
+.destaque {
+    animation: pulse 2s infinite;
+}
+
+/* Slide in */
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+header {
+    animation: slideIn 0.5s ease;
+}
+
+@media (max-width: 768px) {
+    .card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}

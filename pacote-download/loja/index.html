@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Loja Virtual</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <ul id="inform-top">
+                <li>Até 6x sem juros</li>
+                <li>Pix com 3% de desconto</li>
+                <li>Entrega em todo Brasil</li>
+                <li>Site seguro</li>
+            </ul>
+        </div>
+
+
+        <div class="header-midle">
+            <div class="buscador">
+                <form action="#" role="search">
+                    <label for="search-input"></label>
+                    <input type="search" name="pesquisa" id="search-input" placeholder="O que você deseja?">
+                    <button type="button" id="btn-busca">Buscar</button>
+                </form>
+            </div>
+
+            <div class="header-logo">
+                <a href="#"><img src="placeholder.jpg" alt="logo da loja"></a>
+                <h1>Loja Virtual</h1>
+            </div>
+
+            <button type="button" id="btn-carrinho" class="btn-carrinho"><img src="placeholder.jpg" alt=""> Carrinho (<span id="cart-count">0</span>)</button>            
+        </div>
+
+        <div class="header-bottom">
+            <nav class="navegacao" aria-label="navegação principal" >
+                <ul>
+                    <li><a href="#kimono">Kimonos</a></li>
+                    <li><a href="#rash">Rash guards</a></li>
+                    <li><a href="#faixa">Faixas</a></li>
+                    <li><a href="#short">Shorts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h3>Filtros</h3>
+
+            <div class="filter-group">
+                <h4>Categoria</h4>
+                <label><input type="checkbox" name="filter-cat" value="kimono">Kimonos</label>
+                <label><input type="checkbox" name="filter-cat" value="rash">Rash Guards</label>
+                <label><input type="checkbox" name="filter-cat" value="faixa">Faixas</label>
+                <label><input type="checkbox" name="filter-cat" value="short">Shorts</label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Preço</h4>
+                <label><input type="range" id="filter-price" name="filter-price" min="0" max="1000">
+                <p>Até: R$ <span id="price-value">1000</span></p>
+                </label>
+            </div>
+
+            <button id="clear-filters" class="btn-secnd">Limpar filtros</button>
+        </aside>
+
+        <section id="produtos" class="products-section">
+            <h2>Nossos produtos</h2>
+            <div id="products-grid" class="products-grid">
+
+            </div>
+        </section>
+
+        <div id="carrinho" class="carrinho-compra">
+            <div class="conteudo-carrinho">
+                <button class="fechar">&times;</button>
+                <h2>Seu carrinho</h2>
+                <div id="itens-carrinho"></div>
+                <div class="cart-summary">
+                    <p>Total: R$ <span id="total-carrinho">0.00</span></p>
+                    <button id="checkout-btn" class="btn-primary">Finalizar compra</button>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+    <footer>
+        <p>&copy; loja virtual. Todos os direitos reservados.</p>
+    </footer>
+
+    
+</body>
+</html>
